@@ -1,0 +1,23 @@
+{
+  "Books": [
+    {
+      "BookId": 1,
+      "Title": "Harry Potter",
+      "AuthorId": 1,
+      "Author": {
+        "AuthorId": 1,
+        "Name": "J.K. Rowling",
+        "Bio": "British author"
+      },
+      "Genres": [
+        { "GenreId": 1, "Name": "Fantasy" }
+      ]
+    }
+  ],
+  "Authors": [
+    { "AuthorId": 1, "Name": "J.K. Rowling", "Bio": "British author" }
+  ],
+  "Genres": [
+    { "GenreId": 1, "Name": "Fantasy" }
+  ]
+}
